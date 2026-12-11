@@ -48,7 +48,7 @@ Frozen vs. fine-tuned (validation MAE): the frozen model was better for calories
 
 Error analysis: the model tends to underestimate high-calorie and multi-ingredient dishes. Dishes above the training median (208.2 kcal) had an average error of 94.8 kcal, compared with 45.7 kcal for dishes below it.
 
-Test MAE
+![Test MAE](CalCheck_Slide9_Test_MAE.png)
 
 Demo
 
@@ -57,14 +57,17 @@ Live app: (https://calcheck-i320d-hic7kuvzsqeyshu5vakxsn.streamlit.app/)
 Upload an overhead photo of a meal to get estimated calories, protein, carbs, and fat.
 
 Files
-CalCheck_I320D_Final_Project.ipynb (notebook 1) — builds the dataset, trains the baseline and three frozen backbones, saves the best model
-Krish_modle_fine_tuning.ipynb (notebook 2) — fine-tunes MobileNetV2 and saves the result
-tam_evaluation_metric.ipynb (notebook 3) — validation comparison, error analysis, final test scores
-calcheck_dishes_with_validation.csv — dish labels and train/validation/test split
-calcheck_MobileNetV2_frozen.keras (final model) and calcheck_MobileNetV2_finetuned.keras — saved models
-dish_metadata_cafe1.csv, dish_metadata_cafe2.csv, rgb_train_ids.txt, rgb_test_ids.txt — original Nutrition5k files
-FINAL_test_metrics.csv, FINAL_test_predictions.csv, krish_finetune_history.csv, CalCheck_Slide9_Test_MAE.png — results
-app.py, requirements.txt — Streamlit app
+
+- `CalCheck I320D Final Project_.ipynb` (notebook 1) — builds the dataset, trains the baseline and three frozen backbones, saves the best model
+- `Krish_modle fine_tuning.ipynb` (notebook 2) — fine-tunes MobileNetV2 and saves the result
+- tam_evaluation_metric.ipynb (notebook 3) — validation comparison, error analysis, final test scores
+- calcheck_dishes_with_validation.csv — dish labels and train/validation/test split
+- calcheck_MobileNetV2_frozen.keras (final model) and calcheck_MobileNetV2_finetuned.keras — saved models
+- dish_metadata_cafe1.csv, dish_metadata_cafe2.csv, rgb_train_ids.txt, rgb_test_ids.txt — original Nutrition5k files
+- FINAL_test_metrics.csv, FINAL_test_predictions.csv, krish_finetune_history.csv, CalCheck_Slide9_Test_MAE.png — results
+- app.py, requirements.txt — Streamlit app
+
+
 How to Run
 
 The notebooks have saved outputs, so you can read them directly on GitHub. To re-run them in Google Colab:
