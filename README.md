@@ -52,7 +52,7 @@ Test MAE
 
 Demo
 
-Live app: [PASTE STREAMLIT LINK HERE]
+Live app: (https://calcheck-i320d-hic7kuvzsqeyshu5vakxsn.streamlit.app/)
 
 Upload an overhead photo of a meal to get estimated calories, protein, carbs, and fat.
 
