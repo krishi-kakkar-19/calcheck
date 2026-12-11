@@ -1,4 +1,4 @@
-# calcheck
+# CalCheck
 I320D Project
 CalCheck: Estimating Nutrition from a Photo of a Meal
 
